@@ -1,0 +1,5 @@
+s = input('enter num:')
+i = int(input('enter int:'))
+s_i = int(s)
+print(s_i + i)
+print(s_i - i)
