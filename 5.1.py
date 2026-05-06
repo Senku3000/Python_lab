@@ -1,6 +1,9 @@
-with open('data.txt', 'w') as f:
-    f.write('Hello! \n')
-    f.write('1233893749279187298')
-with open('data.txt', 'r') as f:
-    foo = f.readline()
+with open('data.txt', 'r+') as f:
+    foo = f.readlines()
     print(foo)
+    foo.append('123456')
+    f.seek(0)
+    f.writelines(foo)
+    f.seek(0)
+    fred = f.readlines()
+    print(fred)
